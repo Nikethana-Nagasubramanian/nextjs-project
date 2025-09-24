@@ -1,0 +1,25 @@
+{
+  "name": "nextjs-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nikethana-Nagasubramanian/nextjs-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nikethana-Nagasubramanian/nextjs-project/issues"
+  },
+  "homepage": "https://github.com/Nikethana-Nagasubramanian/nextjs-project#readme",
+  "description": "",
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
